@@ -29,4 +29,8 @@ Local: http://localhost:3000/
 Servidor local
 Exemplo
 
+credencias de acesso
+usuário: borgesjuniorj4@gmail.com
+senha: admin123
+
 http://localhost:3000
