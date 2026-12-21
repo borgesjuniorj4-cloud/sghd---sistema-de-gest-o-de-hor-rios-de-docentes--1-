@@ -1,20 +1,32 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+Para executar (rodar) o sistema no servidor local, utilizando o Visual Studio Code, vamos segue os passos abaixos
+1. Abrir o projecto no Visual Studio Code
+1. Abre o Visual Studio Code.
+2. Clica em File → Open Folder.
+3. Selecciona a pasta principal do teu sistem
+   
+2. Abrir o terminal
+No menu superior:
+- Clica em Terminal.
+- Escolhe New Terminal.
+3. Instalar as dependências
+No terminal, executa:
+npm install
 
-# Run and deploy your AI Studio app
 
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/d7218d55-6dcb-4f77-986b-c13439558486
-
-## Run Locally
-
-**Prerequisites:**  Node.js
+Aguarda até terminar. Este comando instala as bibliotecas necessárias para o funcionamento do sistema.
+4. Executar o sistema
+Agora executa:
+npm run dev
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Se estiver tudo correcto, aparecerá uma mensagem semelhante a:
+VITE ready
+
+Local: http://localhost:3000/
+
+
+5. Abrir o sistema no navegador
+Servidor local
+Exemplo
+
+http://localhost:3000
